@@ -1,0 +1,19 @@
+# Build artifacts
+*.o
+*.d
+*.dSYM/
+*.atosw
+*.symcache
+
+# Compiled binaries
+c-app/test_app
+objc/objc_app
+objc-large/objc_large_app
+swift/swift_app
+swift-large/swift_large_app
+
+# IDE
+.idea/
+*.xcodeproj/
+*.xcworkspace/
+.DS_Store
